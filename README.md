@@ -70,4 +70,4 @@ Casi Leyenda es un juego independiente. No está afiliado ni avalado por ningún
 
 Las imágenes se generaron con inteligencia artificial (Gemini) y se retocaron para el juego. Está hecho con [Phaser](https://phaser.io).
 
-Este repositorio contiene el juego ya compilado, no su código fuente. [Licencia](LICENCIA.md) · [Términos y privacidad](https://matiasmarrassini.github.io/casi-leyenda/legal.html)
+Este repositorio contiene el juego ya compilado, no su código fuente. [Novedades](CHANGELOG.md) · [Licencia](LICENCIA.md) · [Términos y privacidad](https://matiasmarrassini.github.io/casi-leyenda/legal.html)
