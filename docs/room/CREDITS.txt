@@ -1,0 +1,6 @@
+Imágenes de Casi Leyenda
+
+Tu personaje, casa, muebles, objetos, jugadores de la cancha, fondos, retratos, trofeos,
+botones, paneles y logo: generados con IA (Gemini) a partir de prompts propios
+y retocados con scripts propios.
+Cortinas y cielo de las ventanas: dibujados en código.
